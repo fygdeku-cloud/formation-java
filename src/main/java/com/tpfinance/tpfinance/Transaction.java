@@ -1,3 +1,5 @@
+package com.tpfinance.tpfinance;
+
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
@@ -12,12 +14,14 @@ public class Transaction {
     private String reference;
     private String description;
     private double montant;
+    private boolean status;
     
-    public Transaction(String t, String r, String d, double m){
+    public Transaction(String t, String r, String d, double m, boolean s){
         this.type = t;
         this.reference = r;
         this.description = d;
         this.montant = m;
+        this.status = s;
     }
     
     public String getType(){
@@ -50,5 +54,13 @@ public class Transaction {
     
     public void setMontant(double m){
         this.montant = m;
+    }
+    
+    public boolean getStatus(){
+        return this.status;
+    }
+    
+    public void setStatus(boolean s){
+        this.status = s;
     }
 }

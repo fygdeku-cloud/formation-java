@@ -1,3 +1,5 @@
+package com.tpfinance.tpfinance;
+
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
@@ -17,7 +19,7 @@ public class Microfinance {
     }
     
     public String getNom(){
-        return this.nom;
+        return this.nom.toUpperCase();
     }
     
     public void setNom(String n){
@@ -25,7 +27,7 @@ public class Microfinance {
     }
     
     public String getAdresse(){
-        return this.adresse;
+        return this.adresse.toLowerCase();
     }
     
     public void setAdresse(String a){

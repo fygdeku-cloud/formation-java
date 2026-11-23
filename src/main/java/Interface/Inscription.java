@@ -4,6 +4,7 @@
  */
 package Interface;
 
+import com.tpfinance.tpfinance.Particulier;
 import javax.swing.JOptionPane;
 
 /**
@@ -228,6 +229,8 @@ public class Inscription extends javax.swing.JFrame {
         String nomf = nom.getText();
         String prenomf = prenom.getText();
         String agef = age.getText();
+        boolean g = g_m.isSelected();
+        Particulier p = new Particulier(nomf, prenomf, g, agef);
 
         
         if(nomf.isEmpty()){

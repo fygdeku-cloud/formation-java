@@ -1,3 +1,5 @@
+package com.tpfinance.tpfinance;
+
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
@@ -10,10 +12,10 @@
 public class Particulier {
     private String nom;
     private String prenom;
-    private String genre;
+    private boolean genre;
     private int age;
     
-    public Particulier(String n, String p, String g, int a){
+    public Particulier(String n, String p, boolean g, int a){
         this.nom = n;
         this.prenom = p;
         this.genre = g;
@@ -28,7 +30,7 @@ public class Particulier {
         return this.prenom;
     }
     
-    public String getGenre(){
+    public boolean getGenre(){
         return this.genre;
     }
     
@@ -44,7 +46,7 @@ public class Particulier {
         this.prenom = p;
     }
     
-    public void setGenre(String g){
+    public void setGenre(boolean g){
         this.genre = g;
     }
     

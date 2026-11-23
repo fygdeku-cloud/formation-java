@@ -1,3 +1,9 @@
+package com.tpfinance.tpfinance;
+
+
+import java.util.Timer;
+import java.util.TimerTask;
+
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
@@ -23,7 +29,7 @@ public class Compte {
     }
     
     public String getNumero(){
-        return this.numero;
+        return this.numero.toLowerCase();
     }
     
     public String getDateCreation(){
@@ -40,5 +46,15 @@ public class Compte {
     
     public void setDateCreation(String d){
         this.date_creation = d;
+    }
+    
+    public void pollingSolde(double s){
+        Timer sold = new Timer();
+        sold.schedule(new TimerTask(){
+            @Override
+            public void run(){
+                System.out.println("Solde : "+s);
+            }
+        }, 10000, 1000);
     }
 }
